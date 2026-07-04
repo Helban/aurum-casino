@@ -41,9 +41,12 @@ game for the Velvet Baccarat tile.
 
 ## Tech and quality
 
-- PageSpeed pass to 100/100/100/100 mobile: inline critical CSS, audit font preloads,
-  verify _headers caching on the live host.
-- Accessibility audit: focus trap in overlays, contrast recheck, full keyboard run.
+- Done (2026-07-04): PageSpeed 100/100/100/100 mobile, measured with Lighthouse
+  (Perf via CLI, A11y/BP/SEO via DevTools). Inlining critical CSS turned out
+  unnecessary, the render-blocking stylesheet cost 0 ms; the wins were a valid
+  robots.txt + sitemap.xml (SEO), aria-labels on the icon-only rail buttons and a
+  contrast bump on `.cur-code` / `.rotate-legal` (A11y).
+- Accessibility audit, remaining: focus trap in overlays, full keyboard run.
 - Manifest screenshots + richer install experience; try screen.orientation.lock in
   fullscreen.
 - Open Graph tags + a social card image so shared links preview properly.
