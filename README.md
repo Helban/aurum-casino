@@ -1,7 +1,7 @@
 # AURUM · Social Casino Demo
 
 A fictional social casino built as a portfolio piece: landscape-first PWA with a playable
-slot machine, dual-currency wallet and daily rewards. Hand-coded HTML, one CSS file and
+slot machine, dual-currency wallet and daily rewards. Plain HTML, one CSS file and
 vanilla JavaScript modules. No framework, no build step, no raster art: every symbol,
 icon and game tile is inline SVG.
 
